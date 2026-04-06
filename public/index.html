@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" rel="preload" />
+    <!-- <script src="https://kit.fontawesome.com/186e4d9dfc.js" rel="preload" crossorigin="anonymous"></script> -->
+    <link rel="stylesheet" href="/admin/public/styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo">Admin Dashboard</div>
+            <i id="menu-icon" class="fa-solid fa-bars" alt="menu icon"></i>
+        </div>
+        <div class="theme-toggle">
+            <input id="theme-toggle-checkbox" type="checkbox" />
+            <label></label>
+        </div>
+        <div class="account-dropdown">Account</div>
+    </header>
+    <div class="main">
+        <div class="nav-container">
+            <nav class="nav">
+                <div class="nav-items">
+                    <a href="/admin" onclick="route(event)" class="nav-item"><i class="fa-solid fa-house"></i> Home</a>
+                    <a href="/admin/users" onclick="route(event)" class="nav-item"><i class="fa-solid fa-users"></i> Users</a>
+                    <a href="/admin/divisions" onclick="route(event)" class="nav-item"><i class="fa-solid fa-sitemap"></i> Divisions</a>
+                    <a href="/admin/personas" onclick="route(event)" class="nav-item"><i class="fa-solid fa-robot"></i> Personas</a>
+                </div>
+                <!-- navigation links -->
+            </nav>
+        </div>
+        <div id="content" class="content">
+            <!-- dynamic content will be loaded here -->
+        </div>
+
+    </div>
+    <script src="/admin/public/script.js"></script>
+</body>
+</html>
